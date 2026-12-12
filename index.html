@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffdf46">
+  <meta name="description" content="Saarthak Bhatia, software engineer at Anduril. Selected work in autonomy, infrastructure, and machine learning at Anduril, OpenAI, The Trade Desk, Tesla, and Georgia Tech.">
+  <title>Saarthak Bhatia — Software Engineer</title>
+  <link rel="icon" href="assets/computer.webp">
+  <link rel="preload" href="assets/Anton.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main>
+    <section class="hero" data-slide="0" id="work" aria-label="Selected work" aria-roledescription="carousel">
+      <header>
+        <a class="logo" href="#work" aria-label="Saarthak Bhatia home">SB<span>.</span></a>
+        <nav aria-label="Main">
+          <a href="#work" aria-current="location">Work</a>
+          <a href="#experience">Experience</a>
+          <a href="#about">About</a>
+        </nav>
+        <a class="pill contact" href="#contact"><i class="envelope" aria-hidden="true"></i>Get in touch</a>
+      </header>
+      <div class="stage">
+        <div class="copy">
+          <div aria-live="polite" aria-atomic="true" class="story">
+            <p class="eyebrow"><span class="sun" aria-hidden="true">✳</span><span id="role">Software Engineer</span></p>
+            <h1><span id="first">Saarthak</span><br><span id="last">Bhatia</span><span class="badge" aria-hidden="true"><b></b></span></h1>
+            <p class="intro">I build software for autonomous flight at <strong>Anduril</strong>. Previously at <strong>OpenAI</strong>, <strong>The Trade Desk</strong>, and <strong>Tesla</strong>.</p>
+          </div>
+          <div class="buttons">
+            <button class="pill" id="explore">Explore work <i class="arrow" aria-hidden="true"></i></button>
+            <button class="pill outline" id="resume"><i class="page" aria-hidden="true"></i>Résumé</button>
+          </div>
+        </div>
+        <div class="visual">
+          <div class="art">
+            <img id="object" src="assets/computer.webp" width="1500" height="1500" alt="A smiling retro computer with three colorful floating keycaps." fetchpriority="high" draggable="false">
+            <i class="spark s1"></i><i class="spark s2"></i><i class="spark s3"></i>
+          </div>
+        </div>
+      </div>
+      <div class="chooser" role="group" aria-label="Choose a project">
+        <button class="round" id="prev" aria-label="Previous slide"><i class="arrow"></i></button>
+        <div class="picks">
+          <button aria-label="Introduction" aria-pressed="true"><img src="assets/computer.webp" alt=""></button>
+          <button aria-label="Anduril" aria-pressed="false"><img src="assets/gauge.webp" alt=""></button>
+          <button aria-label="OpenAI" aria-pressed="false"><img src="assets/disk.webp" alt=""></button>
+          <button aria-label="The Trade Desk" aria-pressed="false"><img src="assets/scope.webp" alt=""></button>
+          <button aria-label="Tesla" aria-pressed="false"><img src="assets/toolbox.webp" alt=""></button>
+        </div>
+        <button class="round" id="next" aria-label="Next slide"><i class="arrow"></i></button>
+      </div>
+    </section>
+    <section id="experience" class="section">
+      <div class="wrap">
+        <h2>Experience</h2>
+        <div class="roles">
+          <details>
+            <summary><span>Anduril</span><span>Software Engineer</span><time>Aug 2026 – Present</time></summary>
+            <p>I built a Bayesian optimization engine that cut simulated flight route costs by 18%. I also added regression tests to the continuous integration pipeline so engineers could validate changes to autonomy software in under 20 minutes.</p>
+          </details>
+          <details>
+            <summary><span>OpenAI</span><span>Member of Technical Staff Intern</span><time>May – Aug 2026</time></summary>
+            <p>On the scaling team, I designed a cache for large code repositories that change frequently as agents work. In benchmarks, median latency fell from 3 seconds to 15 milliseconds. At the 90th percentile it fell from 90 seconds to 50 milliseconds.</p>
+            <p>I worked with researchers to model how much time agents spent waiting for repository state. The model projected savings of about 2,000 agent hours a week.</p>
+          </details>
+          <details>
+            <summary><span>The Trade Desk</span><span>Software Engineering Intern</span><time>May – Aug 2025</time></summary>
+            <p>I built a telemetry pipeline that processed data from over 50,000 jobs a day. I added dashboards and alerts using Grafana and Prometheus, cutting incident response time by 40%.</p>
+          </details>
+          <details>
+            <summary><span>Tesla</span><span>Software Engineering Intern</span><time>Jan – Apr 2025</time></summary>
+            <p>I automated disk cleanup on Jenkins machines that supported Autopilot Maps builds. My release tool connected builds to more than 1,000 Jira tickets a month, saving engineers the work of matching them by hand.</p>
+          </details>
+          <details>
+            <summary><span>Georgia Tech</span><span>Machine Learning Researcher</span><time>Jan – Dec 2024</time></summary>
+            <p>I trained a computer vision model on more than 50,000 labeled images to estimate yaw angle. It reached 93% peak accuracy. I also tested reinforcement learning agents for path planning in simulation.</p>
+          </details>
+          <details>
+            <summary><span>Georgia-Pacific</span><span>Cloud Software Engineering Intern</span><time>May – Aug 2024</time></summary>
+            <p>I built a containerized app to test how on-premises Kubernetes clusters handled load and failures. Automating those tests reduced the system failure rate by 40%.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+    <section id="about" class="section">
+      <div class="wrap bio">
+        <h2>About me</h2>
+        <div>
+          <p>I’m Saarthak, a software engineer at Anduril in Costa Mesa, California. I studied computer science at Georgia Tech, where I started working on computer vision and flight planning.</p>
+          <p>I like finding out where software spends its time. At OpenAI that meant measuring how long an agent waited for code. Today it means getting simulation results back to engineers faster.</p>
+          <div class="education"><strong>Georgia Institute of Technology</strong><br>B.S. in Computer Science · May 2026</div>
+        </div>
+      </div>
+    </section>
+    <footer id="contact" class="section">
+      <div class="wrap">
+        <h2>Get in touch</h2>
+        <div class="links">
+          <a href="mailto:bhatiasaarthak@gmail.com">bhatiasaarthak@gmail.com</a>
+          <a href="https://www.linkedin.com/in/saarthak-bhatia/">LinkedIn</a>
+          <a href="https://github.com/thewalkingperson">GitHub</a>
+        </div>
+        <div class="foot"><span>© 2026 Saarthak Bhatia</span><a href="#work">Back to top</a></div>
+      </div>
+    </footer>
+  </main>
+  <dialog aria-labelledby="modal-title">
+    <div class="dialog-head"><span class="logo">SB.</span><button class="round close" aria-label="Close">×</button></div>
+    <article></article>
+  </dialog>
+</body>
+</html>
